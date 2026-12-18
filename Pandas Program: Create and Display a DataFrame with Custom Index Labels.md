@@ -1,5 +1,6 @@
 # Pandas Program: Create and Display a DataFrame with Custom Index Labels
-
+# NAME: SIVA SAKTHI A 
+# REG NO:212224223005
 ## 🎯 Aim
 
 To create and display a **DataFrame** using the **Pandas** library in Python from a given dictionary, and apply specific index labels to the rows.
@@ -17,8 +18,25 @@ To create and display a **DataFrame** using the **Pandas** library in Python fro
 ---
 
 ## 💻 Program
-Add code here
+~~~
+import pandas as pd
+import numpy as np
 
+exam_data = {
+    'name': ['Anastasia', 'Dima', 'Katherine', 'James'],
+    'score': [12.5, 9, 16.5, np.nan],
+    'attempts': [1, 3, 2, 3],
+    'qualify': ['yes', 'no', 'yes', 'no']
+}
+
+labels = ['a', 'b', 'c', 'd']
+
+df = pd.DataFrame(exam_data, index=labels)
+
+print(df)
+~~~
 ## Output
+<img width="436" height="136" alt="image" src="https://github.com/user-attachments/assets/652f36a0-46ca-4852-8ae8-ebe41e1792a9" />
 
 ## Result
+Thus, the Python program was executed successfully to create and display a Pandas DataFrame with custom index labels.
